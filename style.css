@@ -319,3 +319,7 @@ button.group\/ai:hover {
 [id*="assistant"] form {
   border-radius: 0 !important;
 }
+
+div:has(> div > #chat-assistant-textarea) {
+  border-radius: 0 !important;
+}
