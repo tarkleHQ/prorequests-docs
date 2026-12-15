@@ -305,3 +305,17 @@ button.group\/ai:hover {
   font-size: 13px !important;
   line-height: 20px !important;
 }
+
+/* Step titles in ink (the body rule above is more specific than the step-title rule) */
+#content [data-component-part="step-title"] {
+  color: var(--pr-ink);
+  font-weight: 500;
+}
+
+/* The assistant's question box: square with the site's line */
+#chat-assistant-bar,
+#chat-assistant-bar *,
+[id*="assistant"] textarea,
+[id*="assistant"] form {
+  border-radius: 0 !important;
+}
