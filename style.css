@@ -1,0 +1,194 @@
+/* prorequests.com design tokens mapped to Mintlify (from prorequests-site app/globals.css, components/navigation.tsx and
+   components/ui/button.tsx). Warm canvas, ink text, plum primary button, square controls, regular-weight headings. */
+
+:root {
+  --pr-ink: rgb(22 21 20);
+  --pr-ink-muted: rgb(92 92 92);
+  --pr-ink-quiet: rgb(140 139 137);
+  --pr-line: rgb(231 229 228);
+  --pr-frame: rgb(237 236 234);
+  --pr-panel: rgb(241 240 238);
+  --pr-canvas: rgb(248 248 246);
+  --pr-brand: rgb(146 28 150);
+  --pr-secondary: rgb(22 21 20 / 0.045);
+  --pr-secondary-hover: rgb(22 21 20 / 0.08);
+}
+
+html:not(.dark) body,
+html:not(.dark) #navbar > div:first-child,
+html:not(.dark) #sidebar {
+  background-color: var(--pr-canvas);
+}
+
+body {
+  color: var(--pr-ink);
+}
+
+/* Navbar: the site's 56px bar with a frame-coloured rule, the [P] and wordmark at the site's size */
+#navbar {
+  border-bottom: 1px solid var(--pr-frame);
+}
+
+.nav-logo {
+  height: 1.25rem !important;
+  width: auto !important;
+}
+
+.navbar-link {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--pr-ink);
+}
+
+.navbar-link:hover {
+  color: var(--pr-ink-muted);
+}
+
+/* Primary button: the site's plum button, square, 32px high, 13px text */
+#topbar-cta-button a {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  line-height: 1;
+  height: 2rem;
+  padding: 0 0.75rem;
+  border-radius: 0;
+}
+
+#topbar-cta-button a > span {
+  background-color: var(--pr-brand);
+  border-radius: 0;
+  transition: background-color 150ms ease;
+}
+
+#topbar-cta-button a:hover > span {
+  background-color: rgb(146 28 150 / 0.85);
+}
+
+/* Search: the site's secondary fill, square, no border */
+#search-bar-entry,
+#search-bar-entry-mobile {
+  background-color: var(--pr-secondary);
+  color: var(--pr-ink-muted);
+  border: 1px solid transparent;
+  box-shadow: none;
+  border-radius: 0;
+  font-weight: 400;
+}
+
+#search-bar-entry:hover,
+#search-bar-entry-mobile:hover {
+  background-color: var(--pr-secondary-hover);
+  color: var(--pr-ink);
+}
+
+/* Headings: Geist 400 like the site's titles, 500 for section headings */
+#page-title {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--pr-ink);
+}
+
+#content h2,
+#content h3,
+#content h4 {
+  font-weight: 500;
+  color: var(--pr-ink);
+}
+
+#content p,
+#content li,
+#content td {
+  color: var(--pr-ink-muted);
+}
+
+#content strong {
+  color: var(--pr-ink);
+  font-weight: 500;
+}
+
+.eyebrow {
+  font-weight: 400;
+  color: var(--pr-ink-quiet);
+}
+
+/* Sidebar: ink text, the active page on the secondary fill, square */
+.sidebar-group-header {
+  font-weight: 500;
+  color: var(--pr-ink);
+}
+
+#sidebar-content a {
+  border-radius: 0;
+  font-weight: 400;
+  color: var(--pr-ink-muted);
+}
+
+#sidebar-content li[data-active] > a {
+  background-color: var(--pr-secondary);
+  color: var(--pr-ink);
+  font-weight: 500;
+}
+
+#sidebar-content li:not([data-active]) > a:hover {
+  background-color: var(--pr-secondary);
+  color: var(--pr-ink);
+}
+
+/* Links: ink with a quiet underline, like the site's text links */
+#content a:not(.card):not([class*="button"]) {
+  color: var(--pr-ink);
+  text-decoration: underline;
+  text-decoration-color: rgb(186 183 176);
+  text-underline-offset: 3px;
+  border-bottom: 0;
+}
+
+#content a:not(.card):not([class*="button"]):hover {
+  text-decoration-color: var(--pr-ink);
+}
+
+/* Cards: white on the canvas with the site's line, square */
+.card {
+  background-color: rgb(255 255 255);
+  border: 1px solid var(--pr-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.card:hover {
+  border-color: rgb(214 211 209);
+  background-color: rgb(255 255 255);
+}
+
+.card [data-component-part="card-title"] {
+  font-weight: 500;
+  color: var(--pr-ink);
+}
+
+/* Steps: the plum number marker */
+[data-component-part="step-number"] {
+  background-color: var(--pr-brand);
+  color: rgb(255 255 255);
+  border-radius: 0;
+}
+
+/* Page actions and pagination: square secondary buttons */
+#page-context-menu,
+#page-context-menu button,
+#pagination a {
+  border-radius: 0;
+  font-weight: 400;
+}
+
+/* Code blocks, callouts and tables: square like the site's panels */
+#content pre,
+#content .code-block,
+#content [data-component-part="callout"],
+#content table {
+  border-radius: 0;
+}
+
+#content [data-component-part="callout"] {
+  background-color: var(--pr-panel);
+  border-color: var(--pr-line);
+}

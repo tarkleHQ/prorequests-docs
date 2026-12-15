@@ -18,7 +18,8 @@
     "family": "Geist"
   },
   "appearance": {
-    "default": "light"
+    "default": "light",
+    "strict": true
   },
   "seo": {
     "indexing": "navigable",
@@ -46,13 +47,32 @@
     }
   },
   "contextual": {
-    "options": ["copy", "view", "chatgpt", "claude", "perplexity", "mcp", "add-mcp", "cursor", "vscode"]
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "add-mcp",
+      "cursor",
+      "vscode"
+    ]
   },
   "navbar": {
     "links": [
-      { "label": "Pricing", "href": "https://prorequests.com/pricing" },
-      { "label": "Contact", "href": "https://prorequests.com/contact" },
-      { "label": "Sign in", "href": "https://app.prorequests.com/sign-in" }
+      {
+        "label": "Pricing",
+        "href": "https://prorequests.com/pricing"
+      },
+      {
+        "label": "Contact",
+        "href": "https://prorequests.com/contact"
+      },
+      {
+        "label": "Sign in",
+        "href": "https://app.prorequests.com/sign-in"
+      }
     ],
     "primary": {
       "type": "button",
@@ -70,38 +90,107 @@
       {
         "header": "Product",
         "items": [
-          { "label": "Pricing", "href": "https://prorequests.com/pricing" },
-          { "label": "Sign in", "href": "https://app.prorequests.com/sign-in" },
-          { "label": "Start free trial", "href": "https://app.prorequests.com/sign-up" }
+          {
+            "label": "Pricing",
+            "href": "https://prorequests.com/pricing"
+          },
+          {
+            "label": "Sign in",
+            "href": "https://app.prorequests.com/sign-in"
+          },
+          {
+            "label": "Start free trial",
+            "href": "https://app.prorequests.com/sign-up"
+          }
         ]
       },
       {
         "header": "Company",
         "items": [
-          { "label": "Contact", "href": "https://prorequests.com/contact" },
-          { "label": "Imprint", "href": "https://prorequests.com/imprint" }
+          {
+            "label": "Contact",
+            "href": "https://prorequests.com/contact"
+          },
+          {
+            "label": "Imprint",
+            "href": "https://prorequests.com/imprint"
+          }
         ]
       },
       {
         "header": "Legal",
         "items": [
-          { "label": "Terms", "href": "https://prorequests.com/terms" },
-          { "label": "Privacy", "href": "https://prorequests.com/privacy" }
+          {
+            "label": "Terms",
+            "href": "https://prorequests.com/terms"
+          },
+          {
+            "label": "Privacy",
+            "href": "https://prorequests.com/privacy"
+          }
         ]
       }
     ]
   },
   "navigation": {
     "groups": [
-      { "group": "Overview", "pages": ["index"] },
-      { "group": "Get started", "pages": ["get-started/quickstart"] },
-      { "group": "Sell", "pages": ["sell/services", "sell/stripe", "sell/discounts", "sell/store-pages"] },
-      { "group": "Deliver", "pages": ["deliver/requests", "deliver/forms", "deliver/email-intake"] },
-      { "group": "Clients", "pages": ["clients/clients", "clients/white-label"] },
+      {
+        "group": "Overview",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Get started",
+        "pages": [
+          "get-started/quickstart"
+        ]
+      },
+      {
+        "group": "Sell",
+        "pages": [
+          "sell/services",
+          "sell/stripe",
+          "sell/discounts",
+          "sell/store-pages"
+        ]
+      },
+      {
+        "group": "Deliver",
+        "pages": [
+          "deliver/requests",
+          "deliver/forms",
+          "deliver/email-intake"
+        ]
+      },
+      {
+        "group": "Clients",
+        "pages": [
+          "clients/clients",
+          "clients/white-label"
+        ]
+      },
       {
         "group": "Your workspace",
-        "pages": ["workspace/branding-and-domain", "workspace/team", "workspace/integrations", "workspace/settings"]
+        "pages": [
+          "workspace/branding-and-domain",
+          "workspace/team",
+          "workspace/integrations",
+          "workspace/settings"
+        ]
       }
     ]
+  },
+  "background": {
+    "color": {
+      "light": "#F8F8F6",
+      "dark": "#240A26"
+    }
+  },
+  "styling": {
+    "codeblocks": "system"
+  },
+  "icons": {
+    "library": "lucide"
   }
 }
