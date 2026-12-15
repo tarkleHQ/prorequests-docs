@@ -165,11 +165,39 @@ body {
   color: var(--pr-ink);
 }
 
-/* Steps: the plum number marker */
+/* Steps: a small square number on the panel, like the site's step markers; titles in ink */
 [data-component-part="step-number"] {
-  background-color: var(--pr-brand);
-  color: rgb(255 255 255);
+  background-color: transparent;
+}
+
+[data-component-part="step-indicator"] {
   border-radius: 0;
+  background-color: var(--pr-panel);
+  color: var(--pr-ink);
+  font-weight: 500;
+}
+
+[data-component-part="step-title"] {
+  font-weight: 500;
+  color: var(--pr-ink);
+}
+
+/* The site's buttons have no arrow */
+#topbar-cta-button svg {
+  display: none;
+}
+
+/* Ask Assistant: the site's secondary button, square, no border */
+button.group\/ai {
+  border-radius: 0;
+  box-shadow: none;
+  background-color: var(--pr-secondary);
+  color: var(--pr-ink-muted);
+}
+
+button.group\/ai:hover {
+  background-color: var(--pr-secondary-hover);
+  color: var(--pr-ink);
 }
 
 /* Page actions and pagination: square secondary buttons */
