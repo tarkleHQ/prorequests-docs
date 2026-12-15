@@ -220,3 +220,88 @@ button.group\/ai:hover {
   background-color: var(--pr-panel);
   border-color: var(--pr-line);
 }
+
+/* Type, unified with the site's scale (prorequests-site app/globals.css): nothing larger than the site uses.
+   title = type-display 24/32 (36/44 from 768px), lead = 16/24, h2 = type-heading 18/26, h3 = type-subheading 16/24,
+   body = type-body 15/24, sidebar and cards = type-small 14/24, nav, table of contents and captions = type-meta 13/24. */
+#page-title {
+  font-size: 24px !important;
+  line-height: 32px !important;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 768px) {
+  #page-title {
+    font-size: 36px !important;
+    line-height: 44px !important;
+  }
+}
+
+.prose,
+#content p,
+#content li,
+#content td,
+#content th {
+  font-size: 15px !important;
+  line-height: 24px !important;
+}
+
+#content > p:first-child,
+[data-component-part="page-description"],
+#header .prose p,
+#header p {
+  font-size: 16px !important;
+  line-height: 24px !important;
+  letter-spacing: -0.01em;
+  color: var(--pr-ink-muted);
+}
+
+#content h2 {
+  font-size: 18px !important;
+  line-height: 26px !important;
+  letter-spacing: -0.01em;
+}
+
+#content h3,
+#content h4 {
+  font-size: 16px !important;
+  line-height: 24px !important;
+  letter-spacing: -0.01em;
+}
+
+[data-component-part="step-title"] {
+  font-size: 15px !important;
+  line-height: 24px !important;
+}
+
+#sidebar-content a,
+#sidebar-content li,
+.sidebar-group-header {
+  font-size: 14px !important;
+  line-height: 24px !important;
+}
+
+.card [data-component-part="card-title"] {
+  font-size: 15px !important;
+  line-height: 24px !important;
+}
+
+.card [data-component-part="card-content"],
+.card p {
+  font-size: 14px !important;
+  line-height: 24px !important;
+}
+
+#table-of-contents,
+#table-of-contents a,
+#table-of-contents li,
+.eyebrow,
+#content code:not(pre code) {
+  font-size: 13px !important;
+}
+
+#content pre,
+#content pre code {
+  font-size: 13px !important;
+  line-height: 20px !important;
+}
