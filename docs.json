@@ -192,5 +192,16 @@
   },
   "icons": {
     "library": "lucide"
+  },
+  "thumbnails": {
+    "preset": "classic",
+    "appearance": "dark",
+    "background": "/images/og-background.png",
+    "fonts": {
+      "family": "Geist"
+    },
+    "eyebrow": {
+      "source": "none"
+    }
   }
 }
