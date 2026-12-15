@@ -1,37 +1,33 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# ProRequests Docs: rules for every editor, human or agent
 
-# Documentation project instructions
+This repo is the Mintlify site served at `https://prorequests.com/docs` (Mintlify deployment `pro-requests`, preview
+`https://pro-requests.mintlify.site/docs`, base path `/docs`). The prorequests.com Worker (`prorequests-site`, `worker/index.js`) proxies
+`/docs`, `/_mintlify/*` and `/mintlify-assets/*` to Mintlify and rewrites Mintlify's address to prorequests.com.
 
-## About this project
+## Scope
+- Guides for agencies using ProRequests: services, Stripe, discounts, store pages, requests, forms, email intake, clients, white label,
+  branding and domain, team, integrations and settings.
+- No marketing copy and no features that aren't on a screen in the app. The app has no public API, API keys, MCP server or CLI. The AI
+  components (request summary, reply drafts, org insights) exist in code but are not shown anywhere in the app yet; do not document them
+  until they are.
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+## Facts
+- Check every claim against the app code (`tarkleHQ/prorequests`) or the live app before writing it. A ticket, a plan or memory is a lead,
+  not evidence.
+- Quote UI labels exactly as the app shows them, in bold: **Enable Stripe**, **Approve draft**.
+- The app's ProRequests plans are **Portal** and **Portal Pro**. Don't state prices or the trial length; they change.
+- Demo names: the agency is always "Riders".
 
-## Terminology
+## URLs
+- Every page path is a public URL under `/docs`. Never rename or move a page without adding a redirect in `docs.json`.
+- `/docs/mcp` is Mintlify's docs MCP server. Do not create a page at `mcp`.
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+## Writing
+- Second person, active voice, sentence-case headings, short paragraphs.
+- Frontmatter: `title` and `description` on every page.
+- Internal links are root-relative without `/docs` and without an extension: `/get-started/quickstart`.
+- Use Mintlify components (`<Steps>`, `<Card>`, `<Columns>`, `<Note>`); no raw HTML or inline styles.
+- Add every new page to `navigation` in `docs.json`.
 
-## Style preferences
-
-{/* Add any project-specific style rules below */}
-
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
-
-## Content boundaries
-
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+## Editing workflow
+- Mintlify deploys every push to `main`. Before pushing: `mint validate` and `mint broken-links` must pass.

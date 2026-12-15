@@ -1,0 +1,35 @@
+---
+title: "Stripe"
+description: "Take payments for your services with your own Stripe account."
+---
+Clients pay through your own Stripe account. The money goes to Stripe and then to you; ProRequests doesn't hold it.
+
+## Connect Stripe
+
+<Steps>
+  <Step title="Open the Payments settings">
+    Go to **Settings** and open the **Payments** tab. You'll also find Stripe on the **Integrations** page.
+  </Step>
+  <Step title="Enable Stripe">
+    Click **Enable Stripe**. Until Stripe is enabled, clients can't buy your services.
+  </Step>
+  <Step title="Add your API keys">
+    In your Stripe dashboard, go to **Developers > API keys** and click **Create secret key**. Back in ProRequests, paste your **Publishable key** (it starts with `pk_live_`) and your live secret key. Your keys are encrypted when they're saved.
+  </Step>
+  <Step title="Add the webhook">
+    Follow the webhook instructions on the same tab to add a webhook endpoint in Stripe, then paste its **Webhook signing secret**. The webhook tells ProRequests when a client has paid.
+  </Step>
+  <Step title="Save">
+    Save the keys. You'll see **Stripe keys saved**.
+  </Step>
+</Steps>
+
+## Invoice numbers
+
+On the **Payments** tab, set an **Invoice ID prefix** and the next **Invoice number** for the invoices clients receive.
+
+## What clients see
+
+Clients check out on your store and find their invoices under **Billing** in the portal. A client organization's owner can open **Payment** in the portal to manage their payment method in Stripe.
+
+To turn off payments, click **Disable Stripe**.
