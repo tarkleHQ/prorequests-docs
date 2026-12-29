@@ -1,0 +1,44 @@
+---
+title: "Commission rules"
+"og:title": "Commission rules | ProRequests Docs"
+"twitter:title": "Commission rules | ProRequests Docs"
+description: "Set who earns, on which services, how much, for how long, and whether they are paid in account balance or cash."
+---
+Commission rules decide what a partner earns when a client they referred pays an invoice. The rules are in **Settings**, then **Partners**, in the **Commissions** card.
+
+## Add a rule
+
+1. In **Commissions**, select **Add rule**.
+2. Fill in the **Commission rule** dialog:
+
+| Field | What it does |
+| --- | --- |
+| **Who refers** | **All partners**, or one partner. |
+| **Client buys** | **All services**, or one service. |
+| **Commission** | A number, as a percentage (%) or a fixed amount in your currency. |
+| **Credits** | **All purchases** pays on every paid invoice. **First purchase** pays only on the first. |
+| **Window** | How many days after the person was referred their purchases still earn. Leave it empty for **Forever**. |
+| **Reward** | **Account balance**, spent on your services, or **Cash**, paid outside ProRequests. |
+
+3. Select **Done**, then **Save** at the bottom of the page.
+
+A percentage is taken from the invoice amount. A fixed amount is paid per paid invoice and never more than the invoice.
+
+## The first matching rule pays
+
+Rules are checked from top to bottom, and the first one that matches pays. Put your most specific rules first.
+
+Open the menu on a rule to **Edit**, **Move up**, **Move down** or **Delete** it.
+
+## Example
+
+Riders wants every referral to earn 10% for a year, but a higher reward on one service:
+
+1. **Client buys**: the service. **Commission**: 20%. **Credits**: **All purchases**. **Reward**: **Account balance**.
+2. **Client buys**: **All services**. **Commission**: 10%. **Window**: 365. **Reward**: **Cash**.
+
+A client who buys the service earns the partner 20% in account balance. Any other purchase earns 10% in cash for a year.
+
+<Note>
+If no rule matches, no commission is created.
+</Note>

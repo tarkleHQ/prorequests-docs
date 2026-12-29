@@ -1,0 +1,66 @@
+---
+title: "Application form"
+"og:title": "Application form | ProRequests Docs"
+"twitter:title": "Application form | ProRequests Docs"
+description: "Open a public partner application form, share it by link or embed it, and see what happens after someone applies."
+---
+The application form lets people who are not your clients apply to become a partner. They fill in a short form, and ProRequests adds them to **Clients** and to your partners in one step.
+
+## Open the form
+
+1. Open **Settings**, then **Partners**. The program must be **Enabled**.
+2. In **Application**, turn on **Accept applications**.
+3. Choose whether to turn on **Confirm email first**. It is on by default.
+4. Copy the **Link** to share it, or the **Embed** code to put the form on your website.
+5. Select **Save**.
+
+The embed resizes itself to fit the form, so it needs no fixed height. While **Accept applications** is off, the link and the embed show a not found page.
+
+## What the applicant fills in
+
+The page is titled **Become a partner**. The fields are **First name**, **Last name**, **Email**, **Website** and **How will you promote us?**. Only the first name and the email are required. The button is **Apply**.
+
+## What happens next
+
+<Tabs>
+  <Tab title="Confirm email first is on">
+    1. The applicant sees "Check your email to finish your application."
+    2. They get an email titled "Confirm your application to Riders" with a **Confirm my application** link. The link works once and for 24 hours.
+    3. The link opens a page with a **Confirm my application** button. Nothing is created until they press it.
+    4. After they confirm, the person and the partner are created.
+  </Tab>
+  <Tab title="Confirm email first is off">
+    The person and the partner are created as soon as they select **Apply**.
+  </Tab>
+</Tabs>
+
+Then the status depends on **New partners** in your [approval settings](/partners/set-up):
+
+- **Approve first**: the applicant sees "Thanks. We will let you know once you are approved." They are **Pending**, and you get an email asking you to review them.
+- **Start right away**: the applicant sees "You are a partner." with a **Sign in** button, and gets a welcome email.
+
+<Warning>
+With **Confirm email first** off and **Start right away** on, anyone can become an active partner with any email address. Keep one of them on.
+</Warning>
+
+## Where the applicant appears
+
+- In **Clients**, as a lead with their own organization, with a **Partner** label next to their name.
+- On the **Partners** page, under **Partners**. Use **View application** in the row menu to read what they wrote.
+
+## Signing in
+
+An applicant has no password. They sign in with **Sign in with magic link** on your portal, or choose **Forgot your password?** to set one. The welcome email links to your sign-in page.
+
+<Note>
+Someone who already has a ProRequests account as an agency owner or team member cannot apply with that email. The form asks them to use a different one.
+</Note>
+
+<Columns cols={2}>
+  <Card title="Manage partners" icon="users" href="/partners/manage-partners">
+    Approve, pause and remove partners.
+  </Card>
+  <Card title="What a partner sees" icon="gift" href="/partners/partner-experience">
+    The partner's side after approval.
+  </Card>
+</Columns>

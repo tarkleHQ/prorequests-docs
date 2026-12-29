@@ -171,6 +171,23 @@
         ]
       },
       {
+        "group": "Partners",
+        "pages": [
+          "partners/overview",
+          "partners/set-up",
+          "partners/commission-rules",
+          "partners/application-form",
+          "partners/manage-partners",
+          "partners/partner-experience",
+          "partners/track-your-website",
+          "partners/commissions-and-payouts",
+          "partners/account-balance",
+          "partners/emails",
+          "partners/refunds-and-chargebacks",
+          "partners/faq"
+        ]
+      },
+      {
         "group": "Your workspace",
         "pages": [
           "workspace/branding-and-domain",

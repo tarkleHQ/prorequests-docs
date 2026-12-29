@@ -1,0 +1,30 @@
+---
+title: "Refunds and chargebacks"
+"og:title": "Refunds and chargebacks | ProRequests Docs"
+"twitter:title": "Refunds and chargebacks | ProRequests Docs"
+description: "What happens to a partner's reward and a client's balance when a payment is refunded or disputed, and the Stripe events to turn on."
+---
+When a referred client's payment is refunded in full or disputed, ProRequests takes the partner's reward back so you do not pay for a sale that did not stay.
+
+## Turn on the Stripe events
+
+Open the Stripe webhook you set up for ProRequests and add these events, next to the ones already listed in the setup instructions:
+
+- `charge.refunded`
+- `charge.dispute.created`
+
+Without them, refunds in Stripe do not reach ProRequests.
+
+## What changes
+
+| Situation | Result |
+| --- | --- |
+| A referred client's payment is refunded in full, or disputed | The partner's commission goes back to **Unapproved**. A reward paid as **Account balance** leaves the balance. |
+| The reward was cash you already paid out | The commission stays **Paid** and a note says it was refunded after payout, so you can recover it outside ProRequests. |
+| The client paid part of the purchase with account balance | The balance they used is returned. |
+| A client's top-up is refunded | The funds come off their balance, never more than they added. |
+| A refund is only partial | The reward does not change. |
+
+<Note>
+An invoice still shows as paid after a refund. Use the partner's commission and the client's balance history to see what was reversed.
+</Note>
