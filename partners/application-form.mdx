@@ -4,48 +4,38 @@ title: "Application form"
 "twitter:title": "Application form | ProRequests Docs"
 description: "Open a public partner application form, share it by link or embed it, and see what happens after someone applies."
 ---
-The application form lets people who are not your clients apply to become a partner. They fill in a short form, and ProRequests adds them to **Clients** and to your partners in one step.
+
+The application form lets people apply to join your partner program. ProRequests saves each submission as a contact inquiry and adds the applicant to your partners.
 
 ## Open the form
 
-1. Open **Settings**, then **Partners**. The program must be **Enabled**.
-2. In **Application**, turn on **Accept applications**.
-3. Choose whether to turn on **Confirm email first**. It is on by default.
-4. Copy the **Link** to share it, or the **Embed** code to put the form on your website.
-5. Select **Save**.
+1. Open **Settings**, then **Partners**. Turn on **Enabled**.
+2. Under **Application**, turn on **Accept applications**.
+3. Select **Save**. The **Link** and **Embed** code appear in the **Application** section.
+4. Copy the link to share it, or copy the embed code to put the form on your website.
 
-The embed resizes itself to fit the form, so it needs no fixed height. While **Accept applications** is off, the link and the embed show a not found page.
+The same form is listed in **Settings**, then **Forms**, then **Contacts**. The embed resizes itself to fit the form, so it needs no fixed height. While either **Enabled** or **Accept applications** is off, the link and embed show a not found page.
 
 ## What the applicant fills in
 
-The page is titled **Become a partner**. The fields are **First name**, **Last name**, **Email**, **Website** and **How will you promote us?**. Only the first name and the email are required. The button is **Apply**.
+The page is titled **Become a partner**. The fields are **Name**, **Email**, **Website**, **Location** and **How will you promote us?**. **Name**, **Email** and **How will you promote us?** are required. **Website** and **Location** are optional. The form generates the inquiry subject, so the applicant does not enter one. The button is **Apply**.
 
 ## What happens next
 
-<Tabs>
-  <Tab title="Confirm email first is on">
-    1. The applicant sees "Check your email to finish your application."
-    2. They get an email titled "Confirm your application to Riders" with a **Confirm my application** link. The link works once and for 24 hours.
-    3. The link opens a page with a **Confirm my application** button. Nothing is created until they press it.
-    4. After they confirm, the person and the partner are created.
-  </Tab>
-  <Tab title="Confirm email first is off">
-    The person and the partner are created as soon as they select **Apply**.
-  </Tab>
-</Tabs>
+Submitting the form saves a contact inquiry and adds the applicant to your partner program. There is no email-confirmation step. ProRequests generates the inquiry subject as `Partner Application #<partner ID>`.
 
-Then the status depends on **New partners** in your [approval settings](/partners/set-up):
+The applicant's status depends on **New partners** in your [approval settings](/partners/set-up):
 
-- **Approve first**: the applicant sees "Thanks. We will let you know once you are approved." They are **Pending**, and you get an email asking you to review them.
-- **Start right away**: the applicant sees "You are a partner." with a **Sign in** button, and gets a welcome email.
+- **Approve first**: the applicant is **Pending**, and you get an email asking you to review them. They get the partner welcome email after you approve them.
+- **Start right away**: the applicant becomes an active partner and gets a welcome email with a sign-in link.
 
 <Warning>
-With **Confirm email first** off and **Start right away** on, anyone can become an active partner with any email address. Keep one of them on.
+With **Start right away**, someone can become an active partner using an unverified email address. Choose **Approve first** if you want to review applications before they become active.
 </Warning>
 
 ## Where the applicant appears
 
-- In **Clients**, as a lead with their own organization, with a **Partner** label next to their name.
+- In **Clients**. A new applicant is added as a lead with their own organization and a **Partner** label.
 - On the **Partners** page, under **Partners**. Use **View application** in the row menu to read what they wrote.
 
 ## Signing in
