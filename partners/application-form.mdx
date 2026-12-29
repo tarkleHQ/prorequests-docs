@@ -2,55 +2,46 @@
 title: "Application form"
 "og:title": "Application form | ProRequests Docs"
 "twitter:title": "Application form | ProRequests Docs"
-description: "Open a public partner application form, share it by link or embed it, and see what happens after someone applies."
+description: "Open the Become a partner contact form, share it by link or embed it, and see what happens after someone applies."
 ---
-The application form lets people who are not your clients apply to become a partner. They fill in a short form, and ProRequests adds them to **Clients** and to your partners in one step.
+The application form lets people who are not your clients apply to become a partner. It is a contact form, so every application also arrives as a conversation in your **Inbox**.
 
 ## Open the form
 
 1. Open **Settings**, then **Partners**. The program must be **Enabled**.
 2. In **Application**, turn on **Accept applications**.
-3. Choose whether to turn on **Confirm email first**. It is on by default.
-4. Copy the **Link** to share it, or the **Embed** code to put the form on your website.
-5. Select **Save**.
+3. Select **Save**.
 
-The embed resizes itself to fit the form, so it needs no fixed height. While **Accept applications** is off, the link and the embed show a not found page.
+Saving creates a contact form called **Become a partner**. It appears in **Settings**, then **Forms**, then **Contacts**, with a **System** label next to the other system forms. Open it with **View details** to change its title, description, button text, fields or address, the same way as any contact form. It cannot be deleted.
+
+Copy the **Link** to share it, or the **Embed** code to put it on your website. The link is `/contact/partners` on your portal, and the embed is the same contact form embed you use elsewhere. While **Accept applications** is off, both show a not found page.
 
 ## What the applicant fills in
 
-The page is titled **Become a partner**. The fields are **First name**, **Last name**, **Email**, **Website** and **How will you promote us?**. Only the first name and the email are required. The button is **Apply**.
+By default the form asks for **Name**, **Email**, **Website**, **Subject** and **How will you promote us?**. The button is **Apply**. Only the fields you mark as required must be filled in.
 
-## What happens next
+## What happens when someone applies
 
-<Tabs>
-  <Tab title="Confirm email first is on">
-    1. The applicant sees "Check your email to finish your application."
-    2. They get an email titled "Confirm your application to Riders" with a **Confirm my application** link. The link works once and for 24 hours.
-    3. The link opens a page with a **Confirm my application** button. Nothing is created until they press it.
-    4. After they confirm, the person and the partner are created.
-  </Tab>
-  <Tab title="Confirm email first is off">
-    The person and the partner are created as soon as they select **Apply**.
-  </Tab>
-</Tabs>
+1. The person is added to **Clients** as a lead with their own organization, the same as for any contact form.
+2. A conversation opens in your **Inbox** with what they wrote.
+3. They become a partner. The status depends on **New partners** in your [approval settings](/partners/set-up):
+   - **Approve first**: they are **Pending**, and you get an email asking you to review them.
+   - **Start right away**: they are **Active**, and they get an email telling them they are a partner.
 
-Then the status depends on **New partners** in your [approval settings](/partners/set-up):
-
-- **Approve first**: the applicant sees "Thanks. We will let you know once you are approved." They are **Pending**, and you get an email asking you to review them.
-- **Start right away**: the applicant sees "You are a partner." with a **Sign in** button, and gets a welcome email.
+The applicant sees the same thank you message as any contact form. Reply to them in the **Inbox** like any other conversation.
 
 <Warning>
-With **Confirm email first** off and **Start right away** on, anyone can become an active partner with any email address. Keep one of them on.
+Anyone can fill in a contact form with any email address. Keep **New partners** on **Approve first** if you want to read each application before a link is active.
 </Warning>
 
 ## Where the applicant appears
 
-- In **Clients**, as a lead with their own organization, with a **Partner** label next to their name.
-- On the **Partners** page, under **Partners**. Use **View application** in the row menu to read what they wrote.
+- In **Clients**, with a **Partner** label next to their name.
+- On the **Partners** page, under **Partners**. Use **View application** in the row menu to open their conversation in the **Inbox**.
 
 ## Signing in
 
-An applicant has no password. They sign in with **Sign in with magic link** on your portal, or choose **Forgot your password?** to set one. The welcome email links to your sign-in page.
+An applicant has no password. They sign in with **Sign in with magic link** on your portal, or choose **Forgot your password?** to set one. The email they get when they become a partner links to your sign-in page.
 
 <Note>
 Someone who already has a ProRequests account as an agency owner or team member cannot apply with that email. The form asks them to use a different one.
